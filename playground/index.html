@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Signal Playground</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+</head>
+
+<body>
+    <div class="layout">
+
+        <aside class="sidebar">
+            <h2>Signal</h2>
+
+            <nav>
+                <a href="/" class="nav-link active">Basic</a>
+                <a href="/batch.html" class="nav-link">Batch</a>
+            </nav>
+        </aside>
+
+        <main>
+            <h1>Basic Signal</h1>
+            <p>This is a simple example of a signal in action.</p>
+
+            <p>Value: <strong id="value"></strong></p>
+
+            <button id="inc">
+                Increment
+            </button>
+
+            <button id="random">
+                Random
+            </button>
+
+            <button id="unsubscribe">
+                Unsubscribe
+            </button>
+
+            <pre id="log"></pre>
+
+        </main>
+    </div>
+    <script type="module" src="./scripts/basic.ts"></script>
+</body>
+
+</html>

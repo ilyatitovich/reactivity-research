@@ -1,0 +1,65 @@
+body {
+  font-family: sans-serif;
+  padding: 2rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  border-right: 1px solid #e5e5e5;
+  padding: 24px;
+}
+
+.sidebar h2 {
+  margin-top: 0;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-link {
+  color: #444;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.nav-link:hover {
+  background: #f3f3f3;
+}
+
+.nav-link.active {
+  background: #111;
+  color: white;
+}
+
+.content {
+  padding: 40px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+button {
+  cursor: pointer;
+  margin-right: 0.5rem;
+}
+
+pre {
+  margin-top: 2rem;
+  background: #111;
+  color: #8cff8c;
+  padding: 1rem;
+  border-radius: 8px;
+  min-height: 200px;
+}

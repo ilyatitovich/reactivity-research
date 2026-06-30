@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Signal Playground</title>
+
+    <link rel="stylesheet" href="./styles/main.css" />
+</head>
+
+<body>
+    <div class="layout">
+
+        <aside class="sidebar">
+            <h2>Signal</h2>
+
+            <nav>
+                <a href="/" class="nav-link">Basic</a>
+                <a href="/batch.html" class="nav-link active">Batch</a>
+            </nav>
+        </aside>
+
+        <main>
+            <h1>Batch Demo</h1>
+
+            <label>
+                <input id="use-batch" type="checkbox" checked />
+                Use batch()
+            </label>
+
+            <p>Signal A: <strong id="a">0</strong></p>
+            <p>Signal B: <strong id="b">0</strong></p>
+
+            <p>
+                Shared listener calls:
+                <strong id="calls">0</strong>
+            </p>
+
+            <button id="update">
+                Update both signals
+            </button>
+
+            <button id="reset">
+                Reset
+            </button>
+
+            <pre id="log"></pre>
+
+        </main>
+    </div>
+
+    <script type="module" src="./scripts/batch.ts"></script>
+</body>
+
+</html>
