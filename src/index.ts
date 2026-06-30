@@ -5,6 +5,3 @@ export type {
   Listener,
   Unsubscribe,
 } from "./types";
-
-export { ImmerSignal, objectAtom } from "./core/immerSignal";
-export { ProxyAtom, proxyAtom } from "./core/proxySignal";
